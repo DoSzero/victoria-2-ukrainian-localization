@@ -1,0 +1,457 @@
+#Sphere of Influence
+MEX = {
+	value = 75		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+ECU = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+PEU = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+BOL = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+CHL = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+PRG = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+UCA = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+CLM = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+BRZ = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+URU = {
+	value = 75		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+POR = {
+	value = 100		#relation
+	level = 3		#3=cordial, 4 = friendly, 5 sphere
+	influence_value = 25
+}
+
+FRA = {
+	value = 55
+}
+
+leader = {
+	name = "Baldomero Espartero"
+	date = 1834.1.1
+	type = land
+	personality = diplomatic
+	background = war_college
+	prestige = 0.1
+}
+
+leader = {
+	name = "Francisco Serrano"
+	date = 1833.1.1
+	type = land
+	personality = expert
+	background = war_college
+	prestige = 0.0
+}
+
+leader = {
+	name = "Leopoldo O'Donnell"
+	date = 1836.1.1
+	type = land
+	personality = efficient
+	background = rising_star
+	prestige = 0.0
+}
+
+leader = {
+	name = "Narvaez"
+	date = 1836.1.1
+	type = land
+	personality = efficient
+	background = powerful_friends
+	prestige = 0.0
+}
+
+leader = {
+	name = "Geronimo Valdes"
+	date = 1836.1.1
+	type = land
+	personality = competent
+	background = generals_aide
+	prestige = 0.0
+}
+
+leader = {
+	name = "Van Halen"
+	date = 1823.1.1
+	type = land
+	personality = merciless
+	background = adventurer
+	prestige = 0.1
+}
+
+leader = {
+	name = "Jose Ramon Rodil"
+	date = 1824.1.1
+	type = land
+	personality = merciless
+	background = adventurer
+	prestige = 0.1
+}
+
+#Army
+army = {
+	name = "Центральна армія кристінос"
+	location = 487
+	regiment = {
+		name= "1. Granaderos del Rey"
+		type = infantry
+		home = 487
+	}
+
+	regiment = {
+		name= "2. Granaderos del Rey"
+		type = infantry
+		home = 489
+	}
+
+	regiment = {
+		name= "3. Guardia Real"
+		type = guard
+		home = 481
+	}
+
+	regiment = {
+		name= "1. Brigada de Infanteria 'El Ramillete'"
+		type = infantry
+		home = 503
+	}
+
+	regiment = {
+		name= "2. Brigada de Infanteria"
+		type = infantry
+		home = 509
+	}
+
+	regiment = {
+		name= "3. Brigada de Infanteria"
+		type = infantry
+		home = 513
+	}
+
+	regiment = {
+		name= "1. Brigada de Ingenieros"
+		type = engineer
+		home = 495
+	}
+
+	regiment = {
+		name= "1. Granaderos del Rey"
+		type = cuirassier
+		home = 487
+	}
+
+	regiment = {
+		name= "2. Granaderos del Rey"
+		type = cuirassier
+		home = 489
+	}
+
+	regiment = {
+		name= "3. Granaderos del Rey"
+		type = cuirassier
+		home = 488
+	}
+}
+
+army = {
+	name = "Північна армія"
+	location = 498
+	
+	regiment = {
+		name= "4. Brigada de Infanteria 'San Jorge'"
+		type = infantry
+		home = 498
+	}
+
+	regiment = {
+		name= "1. Brigada de Artilleria"
+		type = artillery
+		home = 476
+	}
+	
+	regiment = {
+		name= "5. Brigada de Infanteria"
+		type = infantry
+		home = 482
+	}
+	
+	regiment = {
+		name= "6. Brigada de Infanteria 'La Granja'"
+		type = infantry
+		home = 483
+	}
+
+	regiment = {
+		name= "7. Brigada de Infanteria"
+		type = infantry
+		home = 497
+	}
+}
+
+army = {
+	name = "Південна армія"
+	location = 512
+
+	regiment = {
+		name= "8. Brigada de Infanteria"
+		type = infantry
+		home = 512
+	}
+
+	regiment = {
+		name= "9. Brigada de Infanteria"
+		type = infantry
+		home = 514
+	}
+
+	regiment = {
+		name= "10. Brigada de Infanteria"
+		type = infantry
+		home = 510
+	}
+
+	regiment = {
+		name= "11. Brigada de Infanteria"
+		type = infantry
+		home = 516
+	}
+	
+	regiment = {
+		name= "12. Brigada de Infanteria"
+		type = infantry
+		home = 515
+	}
+}
+
+army = {
+	name = "Кубинська армія"
+	location = 2209
+	
+	regiment = {
+		name = "1-ша колоніальна бригада"
+		type = infantry
+		home = 474
+	}
+	
+	regiment = {
+		name = "2-га колоніальна бригада"
+		type = infantry
+		home = 2209
+	}
+}
+
+army = {
+	name = "Пуерто-риканська армія"
+	location = 2222
+	
+	regiment = {
+		name = "3-тя колоніальна бригада"
+		type = infantry
+		home = 475
+	}
+}
+
+army = {
+	name = "Філіппінська армія"
+	location = 1455
+	
+	regiment = {
+		name = "4-та колоніальна бригада"
+		type = infantry
+		home = 1455
+	}
+}
+
+army = {
+	name = "Мінданаоська армія"
+	location = 1463
+	
+	regiment = {
+		name = "5-та колоніальна бригада"
+		type = infantry
+		home = 1463
+	}
+}
+
+navy = {
+	name = "Кубинський флот"
+	location = 2212
+	
+	ship = {
+		name = "Santiago"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Hesperides"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Centinela"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Isla de Cuba"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Cristobal Colon"
+		type = frigate
+	}
+	
+	ship = {
+		name= "1a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3a Flotilla de Transporte"
+		type = clipper_transport
+	}
+}
+
+navy = {
+	name = "Філіппінський флот"
+	location = 1455
+	
+	ship = {
+		name = "Alerta"
+		type = manowar
+	}
+	
+	ship = {
+		name = "San Fernando"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Legazpi"
+		type = manowar
+	}
+	
+	ship = {
+		name = "Victoria"
+		type = frigate
+	}
+	
+	ship = {
+		name = "Nuestra Senora del Patrocinio"
+		type = frigate
+	}
+	
+	ship = {
+		name= "1a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3a Flotilla de Transporte"
+		type = clipper_transport
+	}
+}
+
+navy = {
+	name = "Королівський флот Іспанії"
+	location = 506
+	ship = {
+		name= "San Raimundo"
+		type = manowar
+	}
+
+	ship = {
+		name= "Heroe"
+		type = manowar
+	}
+
+	ship = {
+		name= "San Pablo"
+		type = manowar
+	}
+
+	ship = {
+		name= "Ceres"
+		type = frigate
+	}
+
+	ship = {
+		name= "Gloria"
+		type = frigate
+	}
+
+	ship = {
+		name= "Nuestra Senora de Asuncion"
+		type = frigate
+	}
+
+	ship = {
+		name= "Nuestra Senora de Atocha"
+		type = frigate
+	}
+
+	ship = {
+		name= "Santa Sabina"
+		type = frigate
+	}
+
+	ship = {
+		name= "1a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "2a Flotilla de Transporte"
+		type = clipper_transport
+	}
+
+	ship = {
+		name= "3a Flotilla de Transporte"
+		type = clipper_transport
+	}
+}
