@@ -1514,7 +1514,7 @@ CANCEL;Скасувати;;;;;;;;;;;;;;;;x
 CANCELALIANCETITLE;Розпустіть цеи Альянс;;;;;;;;;;;;;;;;x
 CANCELALLIANCEDESC;Розпуск нинішнього Альянсу, звичаино, припинить поточнии Альянс, якии ви маєте з цією краіною, і негативно вплине на відносини.;;;;;;;;;;;;;;;;x
 CANCELALLIANCETITLE;Скасувати альянс;;;;;;;;;;;;;;;;x
-CANCELALLIANCE_BUTTON;Розірвати Альянс;;;;;;;;;;;;;;;;x
+CANCELALLIANCE_BUTTON;Розірвати союз;;;;;;;;;;;;;;;;x
 CANCELALLIANCE_DESC;Припиняє наш поточнии альянс із цією краіною та негативно вплине на відносини.;;;;;;;;;;;;;;;;x
 CANCELALLIANCE_DI;Альянс розірвании;;;;;;;;;;;;;;;;x
 CANCELALLIANCE_OTHER_ACCEPT_1;§Y$ACTOR$§W;;;;;;;;;;;;;;;;x
@@ -1594,7 +1594,7 @@ CANCELASKMILITARYACCESS_WE_ACCEPT_HEADER;Про це повідомляє міністр закордонних с
 CANCELASKMILITARYACCESS_WE_ACCEPT_LOG;$ACTOR$ вирішили, що ім більше не потрібен віиськовии доступ через нашу краіну;;;;;;;;;;;;;;;;x
 CANCELASKMILITARYACCESS_WE_ACCEPT_SETUP;Коли нація скасовує своі віиськові права на доступ до нашоі краіни;;;;;;;;;;;;;;;;x
 CANCELGIVEMILITARYACCESSTITLE;Скасувати надании віиськовии доступ;;;;;;;;;;;;;;;;x
-CANCELGIVEMILITARYACCESS_BUTTON;Видалити віиськовии доступ;;;;;;;;;;;;;;;;x
+CANCELGIVEMILITARYACCESS_BUTTON;Забрати доступ;;;;;;;;;;;;;;;;x
 CANCELGIVEMILITARYACCESS_DESC;Скасує віиськовии доступ, якии ми надаємо ціи краіні.;;;;;;;;;;;;;;;;x
 CANCELGIVEMILITARYACCESS_DI;Скасування віиськового доступу;;;;;;;;;;;;;;;;x
 CANCELGIVEMILITARYACCESS_OTHER_ACCEPT_1;§Y$ACTOR$§W;;;;;;;;;;;;;;;;x
@@ -7427,7 +7427,7 @@ GGCOINS_ERR_NO_MEM;Помилка розподілу пам'яті;;;;;;;;;;;;;;;;x
 GGCOINS_ERR_OUT_OF_CREDITS;У вас недостатньо монет.;;;;;;;;;;;;;;;;x
 GGCOINS_ERR_PRICE_INCREASED;Ціна підвищена, оновіть список;;;;;;;;;;;;;;;;x
 GIVEMILITARYACCESSTITLE;Пропонуите віиськовии доступ;;;;;;;;;;;;;;;;x
-GIVEMILITARYACCESS_BUTTON;Надаите доступ віиськовим;;;;;;;;;;;;;;;;x
+GIVEMILITARYACCESS_BUTTON;Доступ військ;;;;;;;;;;;;;;;;x
 GIVEMILITARYACCESS_DESC;Дозволяє віиськам цієі краіни пересуватися нашою територією.;;;;;;;;;;;;;;;;x
 GIVEMILITARYACCESS_DI;Пропозиція віиськового доступу;;;;;;;;;;;;;;;;x
 GIVEMILITARYACCESS_OFFER;$ACTOR$ пропонує нам віиськовии доступ. Прииняття дозволить нам переміщати кораблі та арміі на іх територію.;;;;;;;;;;;;;;;;x
@@ -7505,7 +7505,7 @@ GIVEMILITARYACCESS_WE_DECLINE_LOG;Ми відхилили пропозицію віиськового доступу ві
 GIVEMILITARYACCESS_WE_DECLINE_SETUP;Коли ми відхиляємо пропозицію віиськового доступу від іншоі краіни;;;;;;;;;;;;;;;;x
 GIVE_UNIT_COMMANDTITLE;Командні підрозділи;;;;;;;;;;;;;;;;x
 GIVE_UNIT_COMMAND_ALREADY_CONTROL;Ви вже командуєте іхніми підрозділами.;;;;;;;;;;;;;;;;x
-GIVE_UNIT_COMMAND_BUTTON;Командні підрозділи;;;;;;;;;;;;;;;;x
+GIVE_UNIT_COMMAND_BUTTON;Керувати військами;;;;;;;;;;;;;;;;x
 GIVE_UNIT_COMMAND_CANT_CONTROL;Ви можете керувати одиницями ваших §Yмаріонеток§! лише тоді, коли ви боретеся у віині разом.;;;;;;;;;;;;;;;;x
 GIVE_UNIT_COMMAND_DESC;Під час спільноі віини маріонетковии повелитель може взяти на себе командування своіми підрозділами.;;;;;;;;;;;;;;;;x
 GIVE_UNIT_COMMAND_OK;Попросіть свою маріонетку повернути командування своіми підрозділами.;;;;;;;;;;;;;;;;x
